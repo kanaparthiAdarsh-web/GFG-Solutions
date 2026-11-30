@@ -34,8 +34,10 @@
 AnyPush tracked this solution across **1 step**.
 
 ## Journey
-1. **Step 1 · first solve** _(2026-11-30)_ — `v1.java`  
+1. **Step 1 · first solve** _(2026-11-30)_  
    This solution counts paths using dynamic programming on a Directed Acyclic Graph (DAG). It employs Kahn's algorithm (topological sort) to process nodes in an or
+
+> ✅ **Merged** — the per-step files were collapsed into `solution.java`. The journey above is the kept record.
 
 ## Current solution
 See [`solution.java`](./solution.java).
