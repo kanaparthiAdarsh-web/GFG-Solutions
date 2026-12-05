@@ -20,8 +20,10 @@
 AnyPush tracked this solution across **1 step**.
 
 ## Journey
-1. **Step 1 · first solve** _(2026-12-05)_ — `v1.java`  
+1. **Step 1 · first solve** _(2026-12-05)_  
    Problem: Count Strongly Connected Components (GeeksforGeeks, Medium)
+
+> ✅ **Merged** — the per-step files were collapsed into `solution.java`. The journey above is the kept record.
 
 ## Current solution
 See [`solution.java`](./solution.java).
