@@ -26,8 +26,10 @@
 AnyPush tracked this solution across **1 step**.
 
 ## Journey
-1. **Step 1 · first solve** _(2026-12-23)_ — `v1.java`  
+1. **Step 1 · first solve** _(2026-12-23)_  
    The problem asks us to build the lexicographically largest permutation by processing elements sequentially and inserting each either at the front or the back of
+
+> ✅ **Merged** — the per-step files were collapsed into `solution.java`. The journey above is the kept record.
 
 ## Current solution
 See [`solution.java`](./solution.java).
