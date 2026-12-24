@@ -25,8 +25,10 @@
 AnyPush tracked this solution across **1 step**.
 
 ## Journey
-1. **Step 1 · first solve** _(2026-12-24)_ — `v1.java`  
+1. **Step 1 · first solve** _(2026-12-24)_  
    Problem: Longest Equal Subarray with K Increments (GeeksforGeeks, Medium)
+
+> ✅ **Merged** — the per-step files were collapsed into `solution.java`. The journey above is the kept record.
 
 ## Current solution
 See [`solution.java`](./solution.java).
